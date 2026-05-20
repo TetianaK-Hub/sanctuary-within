@@ -1,5 +1,6 @@
 import { hexagrams } from "./hexagrams";
 import { useState, useEffect, useRef } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   const [stage, setStage] = useState("landing");
@@ -501,6 +502,7 @@ html {
           0 0 40px rgba(120,170,255,0.6);
       }
       `}</style>
+      <Analytics />
     </div>
   );
 }
